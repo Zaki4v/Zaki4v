@@ -9,10 +9,10 @@ I work across software and hardware—building embedded systems, designing PCBs,
 ## Languages & tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,rust,js,css,tailwind" alt="C, C++, Python, Rust, JavaScript, CSS, and Tailwind CSS" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,rust,js,html,css,tailwind" alt="C, C++, Python, Rust, JavaScript, HTML, CSS, and Tailwind CSS" />
 </p>
 
-C · C++ · Python · Rust · JavaScript · CSS · Tailwind CSS
+C · C++ · Python · Rust · JavaScript · HTML · CSS · Tailwind CSS
 
 ## What I build
 
