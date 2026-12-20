@@ -1,8 +1,18 @@
-# zaie · Robotics, Control & Applied ML
+# zaie · Embedded Systems, Robotics & Applied ML
 
-I build hands-on projects where software meets real-world systems: drone experiments, sensor-based builds, control, and practical machine learning.
+I work across software and hardware—building embedded systems, designing PCBs, and exploring robotics, control, and machine learning.
 
 **Algeria** · Learning by building
+
+---
+
+## Languages & tools
+
+`C` · `C++` · `Python` · `Rust` · `JavaScript` · `CSS` · `Tailwind CSS`
+
+## What I build
+
+**Embedded systems** · **PCB design** · **Robotics** · **PID control** · **Applied machine learning**
 
 ---
 
@@ -37,9 +47,10 @@ I build hands-on projects where software meets real-world systems: drone experim
 
 ## What I’m exploring
 
+- Embedded hardware and PCB design
 - PID control and easier controller calibration
-- Machine learning fundamentals, from decision trees to logistic regression
-- Sensors, data cleaning, and projects that connect models to hardware
+- Machine learning, from decision trees to logistic regression
+- Projects that connect code, sensors, and real-world systems
 
 ## Find me
 
@@ -47,4 +58,4 @@ I build hands-on projects where software meets real-world systems: drone experim
 
 ---
 
-<sub>Small experiments, steady progress, and plenty left to improve.</sub>
+<sub>Build it, test it, improve it.</sub>
